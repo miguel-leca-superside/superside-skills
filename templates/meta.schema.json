@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://superside.com/schemas/skill-meta.schema.json",
+  "title": "Skill sidecar metadata (meta.json)",
+  "description": "The directory's taxonomy layer for a skill. Lives beside SKILL.md and is the ONLY file the directory adds. section/subcategory are NOT stored here — they are derived from the folder path (skills/<section>/<subcategory>/<name>/).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["authorName", "team", "visibility", "source", "status", "submittedAt"],
+  "properties": {
+    "authorName": {
+      "type": "string",
+      "description": "Display name shown on the skill card."
+    },
+    "team": {
+      "type": "string",
+      "description": "Owning team the submitter selected at upload."
+    },
+    "visibility": {
+      "type": "string",
+      "enum": ["internal", "team-only", "public"],
+      "description": "internal = whole org; team-only = owning team; public = external/shareable."
+    },
+    "source": {
+      "type": "string",
+      "enum": ["claude.ai", "claude-code", "other"],
+      "description": "Where the skill was exported from. Set automatically at upload when detectable."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "approved", "rejected"],
+      "description": "pending in submissions/; approved once promoted into skills/; rejected if declined."
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Cross-cutting tags for filtering. Added/curated by the admin at promotion."
+    },
+    "submittedAt": {
+      "type": "string",
+      "format": "date",
+      "description": "ISO date the skill was submitted."
+    },
+    "approvedAt": {
+      "type": "string",
+      "format": "date",
+      "description": "ISO date the skill was promoted into the catalog. Absent while pending."
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "authorName": "Tom Becker",
+  "team": "QA",
+  "visibility": "internal",
+  "source": "claude-code",
+  "status": "approved",
+  "tags": ["Design Systems", "Branding", "QA"],
+  "submittedAt": "2026-05-02",
+  "approvedAt": "2026-05-06"
+}

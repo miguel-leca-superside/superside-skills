@@ -1,0 +1,10 @@
+{
+  "authorName": "Tom Becker",
+  "team": "QA",
+  "visibility": "internal",
+  "source": "claude-code",
+  "status": "approved",
+  "tags": ["QA", "Automation"],
+  "submittedAt": "2026-06-14",
+  "approvedAt": "2026-06-17"
+}
