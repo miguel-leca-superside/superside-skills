@@ -1,0 +1,15 @@
+# Code owners for the Superside skills registry.
+#
+# Everyone listed here is automatically requested for review when a matching
+# path changes — this is how skill submissions get routed to a human.
+#
+# Replace the placeholder handle(s) below with whoever manages this registry.
+# You can use a team (e.g. @your-org/skills-maintainers) once this repo lives
+# in a Superside GitHub org.
+
+# Catalog + submissions — reviewed by the registry owner(s):
+/skills/         @miguel-leca-superside
+/submissions/    @miguel-leca-superside
+
+# Everything else (README, templates, CONTRIBUTING):
+*                @miguel-leca-superside
